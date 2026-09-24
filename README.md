@@ -62,50 +62,6 @@ Play the result in PCSX2. No settings changes are needed.
 
 Every menu is fully navigable in English.
 
-## What is deliberately left in Japanese
-
-This is a dub-style translation, not a scrub. Japanese was kept where it is
-part of the *art* rather than part of the *interface*:
-
-* The title logo and the NERV/SEELE insignia.
-* Cutscene props — handwritten notes, posters, documents.
-* In-world signage: shop shelves and packaging, 安全第一 site boards,
-  evacuation floor plans, the 立ち入り禁止 (KEEP OUT) signs.
-* The 危険 hazard banners on Jet Alone, which are already bilingual.
-* Σ機関 and ΘΑ２ in dialogue — the Japanese script uses those exact glyphs,
-  and the unit artwork mixes "J.A." the same way.
-* **The bilingual screen headers.** The game already draws these with English
-  underneath the Japanese, and that is how they were designed:
-
-  | | |
-  |---|---|
-  | セーブ / DATA SAVE | オプション / OPTION |
-  | コンビニ / CONVENIENCE STORE | ロード / DATA LOAD |
-  | シナリオ選択 / SCENARIO SELECTION | 機密情報 / CONFIDENTIAL INFORMATION |
-  | アイテム / ITEM | 第3新東京市 / TOKYO-3 |
-
-  Replacing the Japanese half would remove a deliberate part of the game's
-  look, not add clarity.
-
-Aside from that, the only Japanese left in the data is developer comments
-inside the sprite-atlas layout files (lines like `; 帯 ( 上 )`). The engine
-reads only the coordinates on those lines, so none of it reaches the screen.
-
-## Translation notes
-
-Text was fitted to the real message box — **34 half-width cells per line**, 62
-on the mission-report screens — and every page was verified to fit.
-
-Terminology is consistent throughout: Angel, A.T. Field, Sync Rate, Unit-01,
-Tokyo-3, NERV, SEELE, Geofront. The pilots are the **"Nth Child" (singular)**,
-following the ADV dub; the Japanese チルドレン is plural, so this is a
-deliberate localisation choice rather than the literal reading.
-
-Spelling is US English throughout. The script was also swept for phrasing
-carried too literally out of the Japanese — the `,` before an ellipsis that
-`……、` produces, hyphenated words split across a line break, and stilted
-constructions like "Is it not...?".
-
 ---
 
 ## Credits and licence
