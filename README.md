@@ -7,7 +7,12 @@ This has only been tested on emulators not real hardware (softmod, hardmod, etc.
 I believe it works for most things but some dialogue causes freezes or crashes.
 Try at your own peril, write to the Issue threads if you encounter a crash.
 
-I haven't fully beat the game myself, as I've been too addicted to Mewgenics.
+I used the original anime's script as well as the EoE movie's script to base my translation.
+I manually edited each UI element that was in Japanese to translate it to English
+while keeping the same style.
+It took me a couple months, I hope you enjoy it :)
+
+I haven't fully beat the game myself, I've gotten around 10 hours in.
 If you encounter something untranslated, an error, or something else,
 please [open a report](https://github.com/basilrum/eva2_ps2_eng_translation/issues/new?template=report.yml) with a detailed description and a
 screenshot :)
