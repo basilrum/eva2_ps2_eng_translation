@@ -3,6 +3,10 @@
 A complete English fan-translation of **Shin Seiki Evangelion 2 — Evangelions**
 (PlayStation 2, SLPS-252.99, Japan-only).
 
+This has only been tested on emulators not real hardware (softmod, hardmod, etc.).
+I believe it works for most things but some dialogue causes freezes or crashes.
+Try at your own peril, write to the Issue threads if you encounter a crash.
+
 I haven't fully beat the game myself, as I've been too addicted to Mewgenics.
 If you encounter something untranslated, an error, or something else,
 please [open a report](https://github.com/basilrum/eva2_ps2_eng_translation/issues/new?template=report.yml) with a detailed description and a
