@@ -23,23 +23,27 @@ distributed here.
 
 ---
 
-## Apply the patch
+## How to install
 
-**Linux / macOS**
+**You need:**
+1. **Your own copy of the game** — an ISO of *Shin Seiki Evangelion 2 —
+   Evangelions* (Japan, SLPS-25299).
+2. **The patch** — `nge2_english.xdelta` from the
+   [Releases page](https://github.com/basilrum/eva2_ps2_eng_translation/releases/latest).
+3. **[Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)** —
+   a free click-and-go patcher for Windows, Mac and Linux.
 
-```sh
-xdelta3 -d -s "Shin Seiki Evangelion 2 - Evangelions (Japan).iso" \
-           patch/nge2_english.xdelta \
-           "NGE2 English.iso"
-```
-
-**Windows** — drag both files onto xdelta UI, or:
-
-```
-xdelta3.exe -d -s "Shin Seiki Evangelion 2 - Evangelions (Japan).iso" patch\nge2_english.xdelta "NGE2 English.iso"
-```
+**Steps:**
+1. Open Delta Patcher.
+2. **Original file:** pick your Japanese ISO.
+3. **XDelta patch:** pick `nge2_english.xdelta`.
+4. Click **Apply patch** and wait — it's a big file.
+5. Open the patched ISO in **PCSX2**. No settings changes needed. Done!
 
 ### Check your source disc first
+
+If you get a **black screen or freeze at boot**, your ISO is probably a
+different dump. The patch only works on this exact one:
 
 ```
 md5  cbe94757814172a7f210ca167154db0a
@@ -47,14 +51,24 @@ md5  cbe94757814172a7f210ca167154db0a
      3,105,521,664 bytes
 ```
 
-An xdelta applied to a different dump produces a corrupt image **and will not
-warn you** — the game simply hangs or shows a black screen. Check the md5.
+The patched ISO should be `48d05ad18cfcb194b21d302a1ee07532`
+(3,162,275,840 bytes). Both are in [`patch/CHECKSUMS.txt`](patch/CHECKSUMS.txt).
 
-The result should come out to `48d05ad18cfcb194b21d302a1ee07532`
-(3,162,275,840 bytes). Both checksums are in [`patch/CHECKSUMS.txt`](patch/CHECKSUMS.txt),
-and this exact round-trip is verified before every release.
+<details>
+<summary>Prefer Terminal?</summary>
 
-Play the result in PCSX2. No settings changes are needed.
+**Linux / macOS**
+```sh
+xdelta3 -d -s "Shin Seiki Evangelion 2 - Evangelions (Japan).iso" \
+           patch/nge2_english.xdelta \
+           "NGE2 English.iso"
+```
+
+**Windows**
+```
+xdelta3.exe -d -s "Shin Seiki Evangelion 2 - Evangelions (Japan).iso" patch\nge2_english.xdelta "NGE2 English.iso"
+```
+</details>
 
 ---
 
