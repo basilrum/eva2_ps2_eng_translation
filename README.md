@@ -51,7 +51,7 @@ md5  cbe94757814172a7f210ca167154db0a
      3,105,521,664 bytes
 ```
 
-The patched ISO should be `25d52f9c0f7dd08d8cb0893d19f49733`
+The patched ISO should be `de86078fff0e757de8bab35799d7983a`
 (3,162,275,840 bytes). Both are in [`patch/CHECKSUMS.txt`](patch/CHECKSUMS.txt).
 
 <details>
